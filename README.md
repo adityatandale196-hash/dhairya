@@ -13,13 +13,13 @@ Dhairya is a Progressive Web App (PWA) designed to be a proactive safety compani
 - **Automated Check-ins:** The "Safety Check" and "Safe Travel" modes start a countdown timer. If the user fails to confirm they are safe within the time limit, the app automatically escalates the situation and alerts their emergency contacts without the user needing to touch their phone.
 - **Cross-Platform:** Being a PWA, it requires no app store download and works instantly on any device (Android, iOS, or Desktop) through the browser.
 
-## ✨ Key Features
+##  Key Features
 - **One-Tap Alert All:** Sends live location and emergency messages to multiple contacts via WhatsApp, SMS, and Email.
 - **Safety Check Mode:** Timed check-ins that automatically escalate to emergency contacts if the user doesn't respond.
 - **Safe Travel Mode:** Tracks travel time and alerts contacts if the user doesn't confirm arriving safely at their destination.
 - **Live Location Sharing:** Integrates Google Maps links into all emergency alerts.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - **Frontend:** React, Vite, Vite-PWA (Deployed on Vercel)
 - **Backend:** Java, Spring Boot (Deployed on Render)
 - **Database:** PostgreSQL (Hosted on Render)
