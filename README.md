@@ -1,13 +1,13 @@
 
-## 🔗 Live Demo
+##  Live Demo
 Experience the app live on any device: [https://dhairya-navy.vercel.app](https://dhairya-navy.vercel.app)
 
 # Dhairya - Smart Women's Safety App
 
-## 🚨 The Problem
+##  The Problem
 In an emergency or when feeling unsafe, manually unlocking a phone, opening an app, and texting multiple people is slow and stressful. Furthermore, if someone is traveling alone and stops responding, there is no automatic system to alert their loved ones or share their live location. Existing safety apps are often reactive rather than proactive.
 
-## 💡 Our Solution
+##  Our Solution
 Dhairya is a Progressive Web App (PWA) designed to be a proactive safety companion. It acts as an automated safety net. 
 - **Emergency SOS:** With one tap, users can instantly broadcast their live location and an emergency message to all their trusted contacts via WhatsApp, SMS, and Email simultaneously.
 - **Automated Check-ins:** The "Safety Check" and "Safe Travel" modes start a countdown timer. If the user fails to confirm they are safe within the time limit, the app automatically escalates the situation and alerts their emergency contacts without the user needing to touch their phone.
